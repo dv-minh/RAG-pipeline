@@ -1,0 +1,15 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+
+data/uploads/*
+data/cache/*
+data/chroma/*
+
+!data/uploads/.gitkeep
+!data/cache/.gitkeep
+!data/chroma/.gitkeep

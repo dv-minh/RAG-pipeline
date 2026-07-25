@@ -1,0 +1,32 @@
+[project]
+name = "modular-rag-visualizer"
+version = "0.1.0"
+description = "Local modular RAG pipeline visualizer"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "marker-pdf",
+    "openai",
+    "pymupdf",
+    "python-dotenv",
+    "rank-bm25",
+    "streamlit",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
